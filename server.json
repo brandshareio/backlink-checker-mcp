@@ -3,13 +3,19 @@
   "name": "io.brandshare/backlink-checker",
   "title": "Brand Share Backlink Checker",
   "description": "Free SEO backlink checker: verify partner links and find which sites you link to link back.",
-  "version": "1.1.0",
+  "version": "1.1.1",
+  "repository": {
+    "url": "https://github.com/brandshareio/backlink-checker-mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://brandshare.io/mcp/",
   "icons": [
     {
       "src": "https://brandshare.io/icons/icon-512x512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
